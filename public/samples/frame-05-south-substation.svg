@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <!-- Elevated dike & gravel yard -->
+  <rect width="1200" height="750" fill="#323D36" />
+  <!-- Pooling seepage water at south levee berm toe -->
+  <path d="M 0 510 Q 280 475 560 520 T 1200 490 L 1200 750 L 0 750 Z" fill="#243844" opacity="0.9" />
+  <path d="M 0 512 Q 280 477 560 522 T 1200 492" fill="none" stroke="#638496" stroke-width="2.5" stroke-opacity="0.6" />
+
+  <!-- South Dike Gravel Service Road -->
+  <rect x="0" y="130" width="1200" height="58" fill="#52504A" />
+
+  <!-- South Levee Substation Yard (Target det-07: x 336..768, y 262..472) -->
+  <g>
+    <!-- Gravel pad & chainlink perimeter -->
+    <rect x="355" y="275" width="390" height="182" fill="#4A4E52" stroke="#85929E" stroke-width="2" stroke-dasharray="6 4" />
+    <!-- Transformer Pads & Control House -->
+    <rect x="385" y="305" width="90" height="56" fill="#646D75" stroke="#2D3338" stroke-width="2" />
+    <rect x="510" y="305" width="84" height="56" fill="#58636C" stroke="#2D3338" stroke-width="2" />
+    <circle cx="535" cy="333" r="12" fill="#7D8994" />
+    <circle cx="570" cy="333" r="12" fill="#7D8994" />
+    <rect x="625" y="305" width="90" height="90" fill="#6E7882" stroke="#2D3338" stroke-width="2" />
+    <!-- Seepage puddle encroaching outer south fence -->
+    <ellipse cx="550" cy="472" rx="145" ry="22" fill="#2B4454" opacity="0.85" />
+  </g>
+
+  <rect x="24" y="24" width="380" height="32" fill="#0B131F" fill-opacity="0.78" />
+  <text x="36" y="45" fill="#B2C0D1" font-family="monospace" font-size="13">ILLUSTRATIVE UAS-01 | 44.9722°N 93.2588°W | ALT 72m | 08:35:50Z</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <!-- Dry elevated urban pad + eastern flood fringe -->
+  <rect width="1200" height="750" fill="#2E383C" />
+  <!-- Floodwater encroaching from east -->
+  <path d="M 740 0 Q 790 220 735 450 T 790 750 L 1200 750 L 1200 0 Z" fill="#233744" opacity="0.88" />
+  <path d="M 755 0 Q 805 220 750 450 T 805 750" fill="none" stroke="#537282" stroke-width="2" stroke-opacity="0.5" />
+
+  <!-- Clinic Parking Lot & Access Roads -->
+  <rect x="130" y="130" width="620" height="440" rx="8" fill="#3A424A" stroke="#4D5761" stroke-width="2" />
+  <!-- East Approach Road (leads to det-05) -->
+  <rect x="750" y="430" width="450" height="84" fill="#3D454D" />
+  <line x1="750" y1="472" x2="1200" y2="472" stroke="#9EA6AD" stroke-width="2" stroke-dasharray="14 10" />
+
+  <!-- Westbank Community Clinic Complex (Target det-04: x 216..720, y 165..435) -->
+  <g>
+    <!-- Main Clinic Roof -->
+    <rect x="236" y="185" width="440" height="220" rx="4" fill="#636E7A" stroke="#2D353D" stroke-width="2" />
+    <rect x="256" y="205" width="400" height="180" fill="#737F8C" />
+    <!-- Rooftop HVAC & Generator Enclosure -->
+    <rect x="285" y="225" width="56" height="38" fill="#4D5761" stroke="#313840" />
+    <rect x="360" y="225" width="44" height="38" fill="#4D5761" stroke="#313840" />
+    <!-- Medical Cross Marker on Ambulance Canopy -->
+    <circle cx="575" cy="295" r="42" fill="#2A343E" stroke="#C5CFD9" stroke-width="2" />
+    <rect x="567" y="271" width="16" height="48" fill="#D45050" />
+    <rect x="551" y="287" width="48" height="16" fill="#D45050" />
+    <!-- Parked Ambulance -->
+    <rect x="468" y="414" width="76" height="32" rx="4" fill="#DCE3EA" stroke="#2F3740" stroke-width="1.5" />
+    <rect x="476" y="422" width="16" height="16" fill="#D45050" />
+  </g>
+
+  <!-- Downed Cottonwood Tree Across East Approach (Target det-05: x 792..1080, y 390..555) -->
+  <g>
+    <!-- Trunk & Rootball -->
+    <ellipse cx="835" cy="410" rx="26" ry="20" fill="#473A2C" />
+    <path d="M 835 415 L 1030 520" stroke="#5A4837" stroke-width="18" stroke-linecap="round" />
+    <path d="M 910 455 L 985 435" stroke="#5A4837" stroke-width="10" stroke-linecap="round" />
+    <!-- Fallen Canopy Foliage -->
+    <circle cx="960" cy="485" r="46" fill="#2E4A36" opacity="0.92" />
+    <circle cx="1010" cy="505" r="38" fill="#385941" opacity="0.9" />
+    <circle cx="920" cy="458" r="32" fill="#27402E" opacity="0.92" />
+  </g>
+
+  <rect x="24" y="24" width="380" height="32" fill="#0B131F" fill-opacity="0.78" />
+  <text x="36" y="45" fill="#B2C0D1" font-family="monospace" font-size="13">ILLUSTRATIVE UAS-02 | 44.9768°N 93.2715°W | ALT 75m | 08:24:40Z</text>
+</svg>

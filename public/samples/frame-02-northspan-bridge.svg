@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="riverBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E313D" />
+      <stop offset="100%" stop-color="#283F4D" />
+    </linearGradient>
+  </defs>
+  <!-- Flooded Riverbanks -->
+  <rect width="1200" height="750" fill="#2A3431" />
+  <!-- Raging river channel -->
+  <path d="M 380 0 C 420 220, 340 480, 410 750 L 920 750 C 860 480, 910 220, 860 0 Z" fill="url(#riverBg)" />
+  <!-- Whitewater turbulence near piers -->
+  <path d="M 460 120 Q 520 280 480 420 T 520 680" fill="none" stroke="#688594" stroke-width="3" stroke-opacity="0.5" />
+  <path d="M 650 80 Q 690 250 660 410 T 700 710" fill="none" stroke="#688594" stroke-width="3" stroke-opacity="0.45" />
+
+  <!-- West & East Approach Roadways -->
+  <rect x="0" y="325" width="330" height="74" fill="#3B4249" />
+  <line x1="0" y1="362" x2="310" y2="362" stroke="#9EA6AD" stroke-width="2" stroke-dasharray="14 10" />
+  <rect x="860" y="325" width="340" height="74" fill="#3B4249" />
+  <line x1="875" y1="362" x2="1200" y2="362" stroke="#9EA6AD" stroke-width="2" stroke-dasharray="14 10" />
+
+  <!-- Northspan Truss Bridge Deck (Target det-03: x 264..720, y 270..465) -->
+  <g>
+    <!-- Scoured west abutment slump & water encroachment -->
+    <ellipse cx="345" cy="362" rx="68" ry="82" fill="#20323C" opacity="0.88" />
+    <path d="M 295 318 L 355 342 L 325 398 L 285 405" fill="#4E4239" stroke="#221D1A" stroke-width="2" />
+    <!-- Bridge Deck -->
+    <rect x="315" y="326" width="560" height="72" fill="#4E5760" stroke="#262C32" stroke-width="2" />
+    <!-- Steel Truss Superstructure Shadow & Chords -->
+    <line x1="320" y1="326" x2="875" y2="326" stroke="#7A8692" stroke-width="5" />
+    <line x1="320" y1="398" x2="875" y2="398" stroke="#7A8692" stroke-width="5" />
+    <path d="M 330 326 L 390 398 L 450 326 L 510 398 L 570 326 L 630 398 L 690 326 L 750 398 L 810 326 L 870 398" fill="none" stroke="#6B7784" stroke-width="3" />
+    <!-- Asphalt Settlement Crack at West Abutment -->
+    <path d="M 318 332 L 342 355 L 332 378 L 352 396" fill="none" stroke="#181C20" stroke-width="4" />
+    <!-- Driftwood Timber Pileup against West Pier -->
+    <g fill="#5C4A38" stroke="#362A1F" stroke-width="1.5">
+      <rect x="445" y="292" width="68" height="10" rx="3" transform="rotate(18 445 292)" />
+      <rect x="435" y="305" width="84" height="11" rx="3" transform="rotate(-12 435 305)" />
+      <rect x="458" y="314" width="60" height="9" rx="3" transform="rotate(8 458 314)" />
+    </g>
+    <!-- Turbulent foam around debris -->
+    <path d="M 430 302 Q 485 280 530 318" fill="none" stroke="#A6C1CE" stroke-width="2.5" stroke-opacity="0.7" />
+  </g>
+
+  <rect x="24" y="24" width="405" height="32" fill="#0B131F" fill-opacity="0.78" />
+  <text x="36" y="45" fill="#B2C0D1" font-family="monospace" font-size="13">ILLUSTRATIVE UAS-01 | 44.9792°N 93.2641°W | PITCH -65° | 08:19:05Z</text>
+</svg>

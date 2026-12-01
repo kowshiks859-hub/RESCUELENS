@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="waterBg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#223542" />
+      <stop offset="50%" stop-color="#2B3E47" />
+      <stop offset="100%" stop-color="#1E2F3A" />
+    </linearGradient>
+    <pattern id="grid1" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+  </defs>
+  <!-- Flooded basin background -->
+  <rect width="1200" height="750" fill="url(#waterBg1)" />
+  <rect width="1200" height="750" fill="url(#grid1)" />
+  <!-- Submerged street grid & curb silhouettes -->
+  <path d="M 0 580 L 1200 500" stroke="#364A54" stroke-width="58" stroke-opacity="0.55" />
+  <path d="M 280 0 L 340 750" stroke="#364A54" stroke-width="46" stroke-opacity="0.5" />
+  <!-- Flood current eddies -->
+  <path d="M 80 180 Q 260 150 410 190 T 820 170 T 1140 210" fill="none" stroke="#4D6773" stroke-width="2" stroke-opacity="0.45" />
+  <path d="M 40 420 Q 220 390 380 430 T 760 400 T 1160 440" fill="none" stroke="#4D6773" stroke-width="2" stroke-opacity="0.4" />
+  <path d="M 120 650 Q 340 620 560 655 T 980 630" fill="none" stroke="#4D6773" stroke-width="2" stroke-opacity="0.35" />
+
+  <!-- Tree canopies sticking out of floodwater -->
+  <g opacity="0.85">
+    <circle cx="170" cy="240" r="36" fill="#2A4234" />
+    <circle cx="192" cy="255" r="24" fill="#355240" />
+    <circle cx="980" cy="180" r="44" fill="#273E30" />
+    <circle cx="1010" cy="205" r="28" fill="#334F3E" />
+    <circle cx="210" cy="610" r="38" fill="#294032" />
+  </g>
+
+  <!-- House 1 (Target det-01: x 408..576, y 217..337) -->
+  <g>
+    <!-- Water wake around foundation -->
+    <rect x="396" y="214" width="190" height="128" rx="6" fill="#17252E" opacity="0.7" />
+    <!-- Gable Roof -->
+    <polygon points="418,225 566,225 566,328 418,328" fill="#5A4B42" stroke="#302823" stroke-width="2" />
+    <polygon points="418,225 566,225 566,276 418,276" fill="#6F5D52" />
+    <line x1="418" y1="276" x2="566" y2="276" stroke="#8C776A" stroke-width="3" />
+    <!-- Chimney -->
+    <rect x="440" y="242" width="18" height="18" fill="#3E3531" />
+    <!-- High-vis distress tarp + 2 stranded persons on ridge -->
+    <polygon points="478,266 516,262 520,285 480,287" fill="#D98A2B" stroke="#F5C469" stroke-width="1.5" />
+    <circle cx="489" cy="272" r="5" fill="#F4F6F8" />
+    <circle cx="505" cy="274" r="5" fill="#F4F6F8" />
+  </g>
+
+  <!-- House 2 Duplex (Target det-02: x 672..936, y 360..517) -->
+  <g>
+    <!-- Floodwater swirl around duplex -->
+    <rect x="665" y="355" width="276" height="166" rx="8" fill="#182731" opacity="0.68" />
+    <!-- Submerged porch roof -->
+    <rect x="688" y="476" width="230" height="28" fill="#3C4C54" stroke="#28353B" stroke-width="1.5" />
+    <!-- Main duplex hip roof -->
+    <rect x="684" y="370" width="238" height="106" fill="#4B5661" stroke="#2D363E" stroke-width="2" />
+    <polygon points="684,370 803,422 684,476" fill="#5B6774" />
+    <polygon points="922,370 803,422 922,476" fill="#414B54" />
+    <line x1="720" y1="422" x2="886" y2="422" stroke="#7A8794" stroke-width="3" />
+    <!-- Partially submerged sedan in driveway -->
+    <rect x="860" y="484" width="52" height="24" rx="5" fill="#465E6D" stroke="#6E8B9C" stroke-width="1" />
+  </g>
+
+  <!-- Subtle UAS HUD Reticle & Telemetry Watermark -->
+  <g stroke="#B2C0D1" stroke-opacity="0.45" fill="none" stroke-width="1.2">
+    <path d="M 560 375 L 585 375 M 615 375 L 640 375 M 600 335 L 600 360 M 600 390 L 600 415" />
+    <rect x="24" y="24" width="1152" height="702" stroke-opacity="0.18" />
+  </g>
+  <rect x="24" y="24" width="380" height="32" fill="#0B131F" fill-opacity="0.78" />
+  <text x="36" y="45" fill="#B2C0D1" font-family="monospace" font-size="13">ILLUSTRATIVE UAS-01 | 44.9814°N 93.2682°W | ALT 68m | 08:14:22Z</text>
+</svg>

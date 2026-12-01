@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #111b2a;
+    color: #f4f6f8;
+    font-family: 'Inter', 'Manrope', system-ui, -apple-system, sans-serif;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #263c58 #111b2a;
+  }
+}
+
+.font-mono-tech {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Leaflet dark operational overrides */
+.leaflet-container {
+  background: #0d1624 !important;
+  font-family: 'Inter', system-ui, sans-serif !important;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #1b2b42 !important;
+  color: #f4f6f8 !important;
+  border: 1px solid #263c58;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+}
+
+.leaflet-control-zoom a {
+  background-color: #1b2b42 !important;
+  color: #f4f6f8 !important;
+  border-color: #263c58 !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #263c58 !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(17, 27, 42, 0.85) !important;
+  color: #7e90a6 !important;
+  font-size: 10px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #b2c0d1 !important;
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  .print-report {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .print-report section,
+  .print-report article {
+    background: #ffffff !important;
+    color: #111827 !important;
+    border-color: #d1d5db !important;
+    break-inside: avoid;
+  }
+  .print-report * {
+    color: #111827 !important;
+  }
+}
